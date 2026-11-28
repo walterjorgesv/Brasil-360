@@ -14,9 +14,10 @@
       .centroeste{background-color:#FF8C4D;}
       .suldeste{background-color: #E6EC17;}
     
-      button{width: 189px; height: 30px; gap: 30px;cursor:pointer; border-radius:20px;font-size:16px; margin:05}
+      button{width: 189px; height: 30px; gap: 30px;cursor:pointer; 
+      border-radius: 20px;font-size:16px; margin:05}
       button:active{ background-color: hsl(240, 27%, 92%);}
-      button:visited{border: blue;}
+      button:visited{border: blue}
     
     h2{
       color: white;
@@ -40,7 +41,7 @@
     margin: 80px; 
     display:contents_flex;
     align-items:center;
-    background-image: url(./img/brasil.png) ;
+    background-image: url(../img/brasil.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
